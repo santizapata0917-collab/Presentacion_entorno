@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración de Entorno de Pruebas en Node.js</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+
+    <div class="slides-container">
+
+        <!-- PORTADA -->
+
+        <section class="slide active">
+            <h1>Configuración de Entorno de Pruebas en Node.js</h1>
+
+            <h3>Teniendo en cuenta Linux, Python y JavaScript</h3>
+
+            <div class="card">
+                <p><strong>Santiago Zapata Viveros</strong></p>
+                <p><strong>Sofía Padierna</strong></p>
+                <p>Calidad de Software</p>
+                <p>ADSO 3194107</p>
+                <p>Junio 2026</p>
+            </div>
+        </section>
+
+        <!-- INTRODUCCIÓN -->
+
+        <section class="slide">
+            <h2>1. Introducción</h2>
+
+            <div class="card">
+                <p>
+                    Un entorno de pruebas en Node.js es el conjunto de herramientas,
+                    configuraciones y procedimientos utilizados para verificar
+                    que una aplicación funcione correctamente antes de ser
+                    puesta en producción.
+                </p>
+
+                <ul>
+                    <li>Detección temprana de errores.</li>
+                    <li>Mayor calidad del software.</li>
+                    <li>Evita afectar funcionalidades existentes.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- OBJETIVOS -->
+
+        <section class="slide">
+            <h2>2. Objetivos</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <h3>Objetivo General</h3>
+
+                    <p>
+                        Configurar un entorno de pruebas en Node.js que permita desarrollar y ejecutar pruebas automatizadas para verificar la calidad, confiabilidad y correcto funcionamiento de una aplicación de software.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Objetivos Específicos</h3>
+
+                    <ul>
+                        <li>Instalar Node.js.</li>
+                        <li>Configurar proyecto.</li>
+                        <li>Instalar Jest.</li>
+                        <li>Crear pruebas.</li>
+                        <li>Ejecutar testing.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- NODE -->
+
+        <section class="slide">
+            <h2>3. Conceptos Fundamentales</h2>
+
+            <div class="card">
+                <h3>¿Qué es Node.js?</h3>
+
+                <p>
+                   Node.js es un entorno de ejecución de JavaScript que permite desarrollar aplicaciones fuera del navegador. Se caracteriza por su alto rendimiento, rapidez y capacidad para manejar múltiples procesos de manera eficiente.
+                </p>
+
+    
+            </div>
+        </section>
+
+        <!-- TESTING -->
+
+        <section class="slide">
+            <h2>Testing</h2>
+
+            <div class="grid">
+<div class="card">
+                <h3>¿Qué es Testing?</h3>
+
+                    <p>El testing es el proceso de evaluar y comprobar que un sistema o aplicación cumple con los requisitos establecidos. Permite identificar fallos, prevenir errores futuros y mejorar la confiabilidad del software.</p>
+                </div>
+                <div class="card">
+                    <h3>Pruebas Unitarias</h3>
+                    <p>Son pruebas que verifican el funcionamiento de funciones o componentes individuales de una aplicación. Su objetivo es asegurar que cada unidad de código produzca los resultados esperados.</p>
+                    <code>Ejemplo: sumar(2,3) → 5</code>
+                </div>
+
+                <div class="card">
+                    <h3>Pruebas de Integración</h3>
+                    <p>Evalúan la interacción entre diferentes módulos o componentes del sistema para comprobar que trabajen correctamente en conjunto.</p>
+                    <code>Ejemplos: <br>API ↔ Base de datos <br>Login de usuario <br>Proceso de compra en una tienda online </code>
+                </div>
+
+                <div class="card">
+                    <h3>Pruebas End-To-End</h3>
+                    <p>Simulan el comportamiento real de un usuario dentro de la aplicación, validando el flujo completo de funcionamiento desde el inicio hasta el resultado final.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HERRAMIENTAS -->
+
+        <section class="slide">
+            <h2>4. Herramientas Necesarias</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <h3>Linux Ubuntu</h3>
+                    <p>Sistema Operativo</p>
+                </div>
+
+                <div class="card">
+                    <h3>Node.js</h3>
+                    <p>Backend JavaScript</p>
+                </div>
+
+                <div class="card">
+                    <h3>NPM</h3>
+                    <p>Gestor de paquetes</p>
+                </div>
+
+                <div class="card">
+                    <h3>Python</h3>
+                    <p>Dependencias de compilación</p>
+                </div>
+
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>Lenguaje principal</p>
+                </div>
+
+                <div class="card">
+                    <h3>Jest</h3>
+                    <p>Framework de pruebas</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PASOS -->
+
+        <section class="slide">
+            <h2>5. Instalación del Entorno</h2>
+
+            <div class="card">
+
+                <ol>
+                    <li>Actualizar Linux</li>
+                    <li>Instalar Node.js y npm</li>
+                    <li>Instalar Python</li>
+                    <li>Crear carpeta del proyecto</li>
+                    <li>Inicializar Node.js</li>
+                    <li>Instalar Jest</li>
+                </ol>
+
+            </div>
+        </section>
+
+        <!-- COMANDOS -->
+
+        <section class="slide">
+            <h2>Comandos Utilizados</h2>
+
+            <div class="card code">
+
+sudo apt update
+
+sudo apt upgrade -y
+
+sudo apt install nodejs npm -y
+
+sudo apt install python3 -y
+
+npm init -y
+
+npm install --save-dev jest
+
+            </div>
+        </section>
+
+        <!-- CALCULADORA -->
+
+        <section class="slide">
+            <h2>Ejemplo Práctico</h2>
+
+            <div class="card">
+
+                <h3>Calculadora en JavaScript</h3>
+
+                <ul>
+                    <li>Sumar</li>
+                    <li>Restar</li>
+                    <li>Multiplicar</li>
+                    <li>Dividir</li>
+                </ul>
+
+                <p>
+                    Se implementa utilizando módulos de Node.js
+                    y posteriormente se valida mediante Jest.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- JEST -->
+
+        <section class="slide">
+            <h2>Pruebas Automatizadas con Jest</h2>
+
+            <div class="card code">
+
+test('suma correctamente', () => {
+ expect(calculadora.sumar(2,3)).toBe(5);
+});
+
+            </div>
+
+            <div class="card">
+                <p>
+                    Jest ejecuta automáticamente las pruebas
+                    y compara el resultado esperado con el resultado obtenido.
+                </p>
+            </div>
+        </section>
+
+        <!-- RESULTADOS -->
+
+        <section class="slide">
+            <h2>Resultados</h2>
+
+            <div class="card success">
+
+                <h3>Pruebas Exitosas</h3>
+
+                <pre>
+PASS calculadora.test.js
+
+✓ suma correctamente
+✓ resta correctamente
+✓ multiplica correctamente
+✓ divide correctamente
+                </pre>
+
+            </div>
+        </section>
+
+        <!-- VENTAJAS -->
+
+        <section class="slide">
+            <h2>Ventajas</h2>
+
+            <div class="grid">
+
+                <div class="card">Detección temprana de errores</div>
+
+                <div class="card">Mayor calidad del software</div>
+
+                <div class="card">Reducción de costos</div>
+
+                <div class="card">Trabajo colaborativo</div>
+
+                <div class="card">Automatización</div>
+
+                <div class="card">CI/CD</div>
+
+            </div>
+        </section>
+
+        <!-- CONCLUSIONES -->
+
+        <section class="slide">
+            <h2>Conclusiones</h2>
+
+            <div class="card">
+                <p>
+                    La configuración de un entorno de pruebas en Node.js
+                    permite garantizar la calidad del software,
+                    detectar errores rápidamente y automatizar
+                    la validación de funcionalidades antes de
+                    su despliegue en producción.
+                </p>
+            </div>
+        </section>
+
+        <!-- FINAL -->
+
+        <section class="slide">
+            <h1>¡Gracias!</h1>
+
+            <div class="card">
+                <p>Preguntas y respuestas</p>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="controls">
+        <button id="prev">← Anterior</button>
+        <button id="next">Siguiente →</button>
+    </div>
+
+    <script src="script.js"></script>
+    <div class="background-animation"></div>
+
+</body>
+
+</html>
